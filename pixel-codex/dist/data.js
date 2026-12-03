@@ -54,7 +54,7 @@ window.PIXELDEX_DATA = {
     { id: "crimson-armor", gameId: "crimson-desert", parentId: "crimson-equipment", name: "방어구", description: "지역과 보스에게서 찾는 특수 방어구", art: "assets/sprites/crimson-knight-of-carnage-plate-helm-256.png", theme: "crimson" },
     { id: "crimson-accessories", gameId: "crimson-desert", parentId: "crimson-equipment", name: "장신구", description: "탐험과 임무에서 발견하는 반지와 귀걸이, 망토", art: "assets/sprites/crimson-accessory-ring-of-lightning-256.png", theme: "crimson" },
     { id: "crimson-mount-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "탈것 장비", description: "전설 탈것을 장식하고 능력치를 높이는 전용 장비", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-abyss", gameId: "crimson-desert", name: "봉인된 어비스 유물", description: "도전 과제를 여는 숨겨진 수집품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-abyss", gameId: "crimson-desert", name: "봉인된 어비스 유물", description: "도전 과제를 여는 숨겨진 수집품", art: "assets/sprites/crimson-sealed-hernand-abyssal-star-256.png", theme: "crimson" },
     { id: "crimson-trials", gameId: "crimson-desert", name: "시련의 정원", description: "연속 보스전 10개 조와 보상을 기록합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-sea-legends", gameId: "crimson-desert", name: "바다의 전설", description: "대해에서 만나는 전설 해양 생물과 도전 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-management", gameId: "crimson-desert", name: "시설 경영", description: "해방한 거점의 사업 시설과 성장 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;
