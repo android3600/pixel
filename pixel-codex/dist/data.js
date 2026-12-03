@@ -49,10 +49,10 @@ window.PIXELDEX_DATA = {
     { id: "cyber-blunt", gameId: "cyberpunk-2077", parentId: "cyber-melee", name: "둔기", description: "한손 둔기, 해머류, 양손 둔기", art: "assets/sprites/electric-baton-alpha-256.png", theme: "cyber" },
     { id: "cyber-blades", gameId: "cyberpunk-2077", parentId: "cyber-melee", name: "블레이드", description: "마체테, 톱날검, 카타나와 검", art: "assets/sprites/errata-256.png", theme: "cyber" },
     { id: "cyber-throwables", gameId: "cyberpunk-2077", parentId: "cyber-melee", name: "투척 무기", description: "투척 나이프와 도끼", art: "assets/sprites/agaou-256.png", theme: "cyber" },
-    { id: "crimson-equipment", gameId: "crimson-desert", name: "특수 장비", description: "파이웰 곳곳에서 발견하는 무기와 방어구", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-equipment", gameId: "crimson-desert", name: "특수 장비", description: "파이웰 곳곳에서 발견하는 무기와 방어구", art: "assets/sprites/crimson-hernandian-crown-256.png", theme: "crimson" },
     { id: "crimson-weapons", gameId: "crimson-desert", parentId: "crimson-equipment", name: "무기", description: "탐험과 전투로 얻는 특별한 무기", art: "assets/sprites/crimson-darkbringer-256.png", theme: "crimson" },
     { id: "crimson-armor", gameId: "crimson-desert", parentId: "crimson-equipment", name: "방어구", description: "지역과 보스에게서 찾는 특수 방어구", art: "assets/sprites/crimson-knight-of-carnage-plate-helm-256.png", theme: "crimson" },
-    { id: "crimson-accessories", gameId: "crimson-desert", parentId: "crimson-equipment", name: "장신구", description: "탐험과 임무에서 발견하는 반지와 귀걸이, 망토", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-accessories", gameId: "crimson-desert", parentId: "crimson-equipment", name: "장신구", description: "탐험과 임무에서 발견하는 반지와 귀걸이, 망토", art: "assets/sprites/crimson-accessory-ring-of-lightning-256.png", theme: "crimson" },
     { id: "crimson-mount-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "탈것 장비", description: "전설 탈것을 장식하고 능력치를 높이는 전용 장비", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-abyss", gameId: "crimson-desert", name: "봉인된 어비스 유물", description: "도전 과제를 여는 숨겨진 수집품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-trials", gameId: "crimson-desert", name: "시련의 정원", description: "연속 보스전 10개 조와 보상을 기록합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -67,7 +67,7 @@ window.PIXELDEX_DATA = {
     { id: "crimson-animal-sightings", gameId: "crimson-desert", name: "희귀 생물 목격 기록", description: "파이웰과 대해에서 기록하는 희귀 동물·생물 목격 지식입니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-ships", gameId: "crimson-desert", name: "선박", description: "항구에서 구매하거나 파견으로 건조하는 일반 선박", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-ocean-islands", gameId: "crimson-desert", name: "대해의 섬", description: "Charting the Unknown에서 탐험하는 섬과 정박지", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-abyss-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "어비스 기어", description: "무기와 방어구에 장착하는 특수 전투 효과", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-abyss-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "어비스 기어", description: "무기와 방어구에 장착하는 특수 전투 효과", art: "assets/sprites/crimson-storms-echo-256.png", theme: "crimson" },
     { id: "crimson-bells", gameId: "crimson-desert", name: "파이웰의 종", description: "대륙 곳곳의 종을 울려 지도를 밝히는 탐험 목표", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-legendary-animals", gameId: "crimson-desert", name: "전설의 동물", description: "특별한 탈것과 장식품을 남기는 전설 동물", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-legendary-insects", gameId: "crimson-desert", name: "전설의 곤충", description: "희귀한 전설 곤충과 발견 위치를 기록하는 수집 항목", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons", "crimson-armor"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;

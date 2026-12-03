@@ -123,16 +123,17 @@ def kind(i,sub):
   if sub in('천 의복','의복'): return 'robe'
   if sub in('작업복','전투복','잠수복'): return 'suit'
   return 'cloth'
-os.chdir('ca')
-for line in open(sys.argv[1]):
-  i,sub=line.rstrip('\n').split('\t'); k=kind(i,sub)
-  base={'plate':STEEL,'phelm':STEEL,'pgloves':STEEL,'pboots':STEEL,'leather':LEATHER,'lhelm':LEATHER,'gloves':LEATHER,'boots':LEATHER}.get(k,CLOTH)
-  c=next((v for kk,v in SET if kk in i),None)
-  if c is None:
-    h=int(hashlib.md5(i.encode()).hexdigest(),16); c=tuple(max(0,min(255,v+((h>>(8*j))%40)-20)) for j,v in enumerate(base))
-  a=GOLD if sum(c)<450 else (170,40,50)
-  g={'plate':lambda:plate_armor(c,a),'phelm':lambda:helm_plate(c,a),'lhelm':lambda:helm_leather(c,a),'hood':lambda:hood(c,a),'mask':lambda:mask(c,a),
-     'leather':lambda:leather_armor(c,a),'cloth':lambda:cloth_armor(c,a),'robe':lambda:cloth_armor(c,a,True),'suit':lambda:suit(c,a),'cloak':lambda:cloak(c,a),
-     'gloves':lambda:gloves(c,a),'pgloves':lambda:gloves(c,a,True),'boots':lambda:boots(c,a),'pboots':lambda:boots(c,a,True),'divehelm':lambda:diving_helm(c,a),
-     'blindfold':lambda:hat(c,a,'blindfold'),'chef':lambda:hat(c,a,'chef'),'pirate':lambda:hat(c,a,'pirate'),'bicorne':lambda:hat(c,a,'bicorne'),'miner':lambda:hat(c,a,'miner'),'hat':lambda:hat(c,a,'hat')}[k]()
-  g.save(i)
+if __name__=="__main__":
+  os.chdir("ca")
+  for line in open(sys.argv[1]):
+    i,sub=line.rstrip('\n').split('\t'); k=kind(i,sub)
+    base={'plate':STEEL,'phelm':STEEL,'pgloves':STEEL,'pboots':STEEL,'leather':LEATHER,'lhelm':LEATHER,'gloves':LEATHER,'boots':LEATHER}.get(k,CLOTH)
+    c=next((v for kk,v in SET if kk in i),None)
+    if c is None:
+      h=int(hashlib.md5(i.encode()).hexdigest(),16); c=tuple(max(0,min(255,v+((h>>(8*j))%40)-20)) for j,v in enumerate(base))
+    a=GOLD if sum(c)<450 else (170,40,50)
+    g={'plate':lambda:plate_armor(c,a),'phelm':lambda:helm_plate(c,a),'lhelm':lambda:helm_leather(c,a),'hood':lambda:hood(c,a),'mask':lambda:mask(c,a),
+       'leather':lambda:leather_armor(c,a),'cloth':lambda:cloth_armor(c,a),'robe':lambda:cloth_armor(c,a,True),'suit':lambda:suit(c,a),'cloak':lambda:cloak(c,a),
+       'gloves':lambda:gloves(c,a),'pgloves':lambda:gloves(c,a,True),'boots':lambda:boots(c,a),'pboots':lambda:boots(c,a,True),'divehelm':lambda:diving_helm(c,a),
+       'blindfold':lambda:hat(c,a,'blindfold'),'chef':lambda:hat(c,a,'chef'),'pirate':lambda:hat(c,a,'pirate'),'bicorne':lambda:hat(c,a,'bicorne'),'miner':lambda:hat(c,a,'miner'),'hat':lambda:hat(c,a,'hat')}[k]()
+    g.save(i)
