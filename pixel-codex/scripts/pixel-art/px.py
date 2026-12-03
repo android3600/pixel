@@ -33,3 +33,5 @@ class G:
     im.save(name+'-64.png'); im.resize((256,256),Image.NEAREST).save(name+'-256.png')
     cols={O[x,y] for x in range(n) for y in range(n) if O[x,y][3]}
     print(name,im.getbbox(),len(cols),'colors'); return im
+def sh(c,f): return tuple(max(0,min(255,int(v*f))) for v in c)
+def lt(c,f): return tuple(min(255,int(v+(255-v)*f)) for v in c)
