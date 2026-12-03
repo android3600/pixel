@@ -1,0 +1,1162 @@
+[
+  {
+    "name": "Albino American Alligator",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "American Alligator",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Albino Spectacled Caiman",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "American Black Bear",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "American Crocodile",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "American Red Fox",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Black Fox",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Blue Axanthic Iguana",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Box Turtle",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Canada Goose",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Cane Toad",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Corn Snake",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Eastern Coral Snake",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Eastern Cottontail Rabbit",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Eastern Diamondback Rattlesnake",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Eastern Gray Squirrel",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Eastern Spotted Skunk",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Gloriana Opossum",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Golden Fox",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Gray Fox",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Green Iguana",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Gulf Coast Box Turtle",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Leonida Black Bobcat",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Leonida Bobcat",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Leonida Black Panther",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Leonida Cottonmouth",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Leonida Kingsnake",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Leonida Panther",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Leonida Wild Turkey",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Leonida Wild White Tom",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Marsh Rabbit",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Mosaic Mottled Duck",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Mottled Duck",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Nile Monitor",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Nine-Banded Armadillo",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "North American River Otter",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Northern Albino Raccoon",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Northern Black Coyote",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Northern Coyote",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Northern Raccoon",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Northern Silver Coyote",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Nutria",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Piebald Whitetail Buck",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Round-Tailed Muskrat",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Snapping Turtle",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Softshell Turtle",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Soot-Spotted Cottontail Rabbit",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Spectacled Caiman",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Spotted Wild Boar",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Super Red Iguana",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "White River Otter",
+    "group": "Hunting",
+    "rare": true
+  },
+  {
+    "name": "Whitetail Deer",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Wild Boar",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Swamp Alligator",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Black Bear",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Wild Boar",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Coyote",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Crocodile",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Buck",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique White Fox",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "Unique Panther",
+    "group": "Hunting",
+    "rare": false
+  },
+  {
+    "name": "American Eel",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Spadefish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Spanish Mackerel",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Tarpon",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Thread Herring",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Black Drum",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Black Grouper",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Bluegill",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Bluestriped Grunt",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Candy Fish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Channel Catfish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Cobia",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Common Snook",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Great Barracuda",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Greater Amberjack",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Green Moray Eel",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Hogfish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Lake Chubsucker",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Largemouth Bass",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Leonida Gar",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Littlehead Porgy",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Mahi-Mahi",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Northern Red Snapper",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Permit",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Red Lionfish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Redbreast Sunfish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Redfin Pickerel",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Rock Sea Bass",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Salt Fish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Spotted Moray Eel",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Stoplight Parrotfish",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Striped Bass",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Tiger Grouper",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Yellowfin Tuna",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Yellowtail Snapper",
+    "group": "Fishing",
+    "rare": false
+  },
+  {
+    "name": "Alpine Goat",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "American Quarter Horse",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Bengal Tiger",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Big Brown Bat",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Bottlenose Dolphin",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Brown Rat",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Chimpanzee",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Gulf Coast Sheep",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Holstein Cattle",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "House Mouse",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Humpback Whale",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Leonida Manatee",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Orca",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "American Yorkshire Pig",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Rhesus Macaque",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Short-Beaked Common Dolphin",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "Sperm Whale",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "White-Headed Capuchin",
+    "group": "Mammals",
+    "rare": false
+  },
+  {
+    "name": "American Shorthair",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Balinese",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Bengal",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Blotched Tabby",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Bombay",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Bullworth Longhair",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Calico",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Chocolate Longhair",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Cream Longhair",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Ginger Longhair",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Ginger Tabby",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Mackerel Tabby",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Persian",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Ragdoll",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Red Tabby",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Russian Blue",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Striped Tabby",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "American Pit Bull Terrier",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "American Foxhound",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Australian Shepherd",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Belgian Malinois",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Border Collie",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Boxer",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Catahoula Cur",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Chihuahua",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Doberman Pinscher",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "French Bulldog",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "German Shepherd",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Gloriana Dog",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Labrador Retriever",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Maltese Dog",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Rottweiler",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Standard Poodle",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "Yorkshire Terrier",
+    "group": "Cats & Dogs",
+    "rare": false
+  },
+  {
+    "name": "American Bullfrog",
+    "group": "Reptiles & Amphibians",
+    "rare": false
+  },
+  {
+    "name": "Gopher Tortoise",
+    "group": "Reptiles & Amphibians",
+    "rare": false
+  },
+  {
+    "name": "Green Tree Frog",
+    "group": "Reptiles & Amphibians",
+    "rare": false
+  },
+  {
+    "name": "Green Sea Turtle",
+    "group": "Reptiles & Amphibians",
+    "rare": false
+  },
+  {
+    "name": "Southern Leopard Frog",
+    "group": "Reptiles & Amphibians",
+    "rare": false
+  },
+  {
+    "name": "Southern Toad",
+    "group": "Reptiles & Amphibians",
+    "rare": false
+  },
+  {
+    "name": "American Anhinga",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American Barn Owl",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American Crow",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American Flamingo",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American Goldfinch",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American Pekin Duck",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American Robin",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American White Ibis",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "American White Pelican",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Bald Eagle",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Black-Capped Chickadee",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Black Vulture",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Blue Jay",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Blue-and-Yellow Macaw",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Caspian Tern",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Common Loon",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Crested Caracara",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Cubalaya Chicken",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Double-Crested Cormorant",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Eastern Brown Pelican",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Eastern Great Horned Owl",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Glossy Ibis",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Golden Eagle",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Great Blue Heron",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Great Egret",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Herring Gull",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "House Finch",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "House Sparrow",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Indian Peacock",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Killdeer",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Laughing Gull",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Leghorn Chicken",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Magnificent Frigatebird",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Monk Parakeet",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "New World Oriole",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Northern Cardinal",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Northern Gannet",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Northern Mockingbird",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Orchard Oriole",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Peregrine Falcon",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Purple Gallinule",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Red-Bellied Woodpecker",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Red-Cockaded Woodpecker",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Red-Crowned Parrot",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Red-Shouldered Hawk",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Red-Tailed Hawk",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Rock Pigeon",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Roseate Spoonbill",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Sanderling",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Scarlet Macaw",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Scrub Jay",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Spot-Breasted Oriole",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Spotted Sandpiper",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Tricolored Heron",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Trumpeter Swan",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Turkey Vulture",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Western Osprey",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Whooping Crane",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Wood Stork",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Yellow-Crested Cockatoo",
+    "group": "Birds",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Bluefin Tuna",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Goliath Grouper",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Sailfish",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Atlantic Stingray",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Blacktip Shark",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Blue Land Crab",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Bull Shark",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Giant Oceanic Manta Ray",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Great Hammerhead Shark",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Koi",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Leonida Stone Crab",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Moon Jellyfish",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "North Atlantic Swordfish",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Nurse Shark",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Portuguese Man O' War",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Spotted Eagle Ray",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Tiger Shark",
+    "group": "Aquatic",
+    "rare": false
+  },
+  {
+    "name": "Yellowtail Damselfish",
+    "group": "Aquatic",
+    "rare": false
+  }
+]

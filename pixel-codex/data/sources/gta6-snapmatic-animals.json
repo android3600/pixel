@@ -1,0 +1,11 @@
+[
+  { "name": "Snapmatic Panther", "county": "Mariana County", "clue": "Belpoint Island 부근에서 목격" },
+  { "name": "Snapmatic Black Bear", "county": "Mariana County", "clue": "Hamlet 남쪽에서 목격" },
+  { "name": "Snapmatic Alligator", "county": "Mariana County", "clue": "Wetman Bay와 Cottonmouth Lake 사이" },
+  { "name": "Snapmatic Golf Course Alligator", "county": "Vice-Dale County", "clue": "Leaf Links 4번 홀 부근" },
+  { "name": "Snapmatic Coyote", "county": "Leonard County", "clue": "Belville 북쪽 농장 부근" },
+  { "name": "Snapmatic White Fox", "county": "Kelly County", "clue": "Emerald Springs 북쪽 Howe Dairy 부근" },
+  { "name": "Snapmatic Wild Boar", "county": "Kelly County", "clue": "Wild Hog Point 옛 레이더 기지 부근" },
+  { "name": "Snapmatic Swamp Alligator", "county": "Kelly County", "clue": "Buckskin Swamp 내부" },
+  { "name": "Snapmatic Buck", "county": "Lummox County", "clue": "Grayson 북동쪽 해안" }
+]

@@ -1,0 +1,14 @@
+[
+  { "name": "Binoculars", "mission": "챕터 1 · Gone Fishing", "location": "스토리 자동 획득" },
+  { "name": "Flashlight", "mission": "챕터 1 · Gone Fishing", "location": "스토리 자동 획득" },
+  { "name": "Duffel Bag", "mission": "챕터 1 · Lab Fees", "location": "Brian의 집세 수금 중 자동 획득" },
+  { "name": "Headphones", "mission": "전자제품 상점 구매", "location": "전자제품 상점 15곳 중 한 곳" },
+  { "name": "Pry Bar", "mission": "챕터 3 · Meet the Heders", "location": "스토리 자동 획득" },
+  { "name": "Masks", "mission": "스토리 강도 임무 또는 상점 구매", "location": "강도 임무 자동 지급·일부 총기 상점" },
+  { "name": "Metal Detector", "mission": "챕터 1 · Island Dreams", "location": "Kenton과 함께하는 의뢰 중 자동 획득" },
+  { "name": "Slim Jim", "mission": "챕터 2 · Moses", "location": "Moses에게 차량을 가져다주는 임무 중 자동 획득" },
+  { "name": "Snap Gun", "mission": "챕터 3 · Yasmani's Jewelry Jobs", "location": "스토리 자동 획득" },
+  { "name": "Cut-Off Tool", "mission": "챕터 3 · Meet the Heders", "location": "스토리 자동 획득" },
+  { "name": "Key Cloner", "mission": "챕터 3 · Clonin' Keys, Makin' GS", "location": "Randy를 위해 Zorrusso를 훔치는 임무 중 자동 획득" },
+  { "name": "Dye Pack Jammer", "mission": "챕터 3 · Credit Check", "location": "Raul의 조직을 만나는 임무 중 자동 획득" }
+]

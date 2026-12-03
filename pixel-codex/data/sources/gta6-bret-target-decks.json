@@ -1,0 +1,17 @@
+[
+  { "name": "Adrenal Glands and Venison", "targets": "White Tail Doe · White Tail Buck" },
+  { "name": "Hog Endocrine Glands", "targets": "Leonida Wild White Tom · Eastern Spotted Skunk · Wild Boar" },
+  { "name": "Cane Toad Venom Glands", "targets": "Cane Toad · Nutria · Nile Monitor" },
+  { "name": "Rattlesnake Venom and an Armadillo Shell", "targets": "Golden Fox · Eastern Diamondback Rattlesnake · Nine-Banded Armadillo" },
+  { "name": "Black Fur and Predator Glands", "targets": "Northern Black Coyote · Black Fox · Leonida Black Panther" },
+  { "name": "Crocodile Meat and Cottonmouth Glands", "targets": "American Crocodile · Leonida Cottonmouth · Marsh Rabbit" },
+  { "name": "White Fur and Feathers", "targets": "Northern Albino Raccoon · Canada Goose · North American White River Otter" },
+  { "name": "Boar Meat and Bear Meat", "targets": "Gloriana Opossum · Spotted Wild Boar · American Black Bear" },
+  { "name": "Turtle Shells and Iguana Genes", "targets": "Gulf Coast Box Turtle · Blue Axanthic Iguana · Leonida Black Bobcat" },
+  { "name": "Musk Glands and Gator Skin", "targets": "Round-Tailed Muskrat · Albino American Alligator · Mosaic Mottled Duck" },
+  { "name": "Iguana Glands and Turtle Meat", "targets": "Super Red Iguana · Softshell Turtle · Piebald Whitetail Buck" },
+  { "name": "Rare Pelts and Rarer Glands", "targets": "Northern Silver Coyote · Soot-Spotted Cottontail Rabbit · Albino Spectacled Caiman" },
+  { "name": "Snapmatic Panther", "targets": "Unique Panther" },
+  { "name": "Snapmatic Coyote", "targets": "Unique Coyote" },
+  { "name": "Snapmatic White Fox", "targets": "Unique White Fox" }
+]

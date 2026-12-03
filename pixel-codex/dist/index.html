@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6fc">
+  <meta name="description" content="게임별 아이템을 도트 이미지로 탐색하고 수집하는 달순 수집픽셀도감">
+  <title>달순 수집픽셀도감</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=20261125-5">
+<script src="data.js?v=20261201-271" defer></script>
+  <script src="gta6-collectibles.js?v=20261201-5" defer></script>
+  <script src="app.js?v=20261201-2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#/" aria-label="달순 수집픽셀도감 홈">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>달순 수집픽셀도감<span class="brand-period" aria-hidden="true">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a id="nav-games" href="#/">게임 목록</a>
+        <a id="nav-collection" href="#/collection">내 수집품<span id="nav-count" class="nav-count">0</span></a>
+      </nav>
+      <form id="search-form" class="search" role="search">
+        <label class="sr-only" for="search-input">아이템 검색</label>
+        <button type="submit" class="search-submit" aria-label="검색">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="5.6"/><path d="m15 15 4.5 4.5" stroke-linecap="round"/></svg>
+        </button>
+        <input id="search-input" type="search" name="q" placeholder="아이템 검색" autocomplete="off" enterkeyhint="search" required>
+      </form>
+    </div>
+  </header>
+  <main class="shell main" id="main" tabindex="-1" aria-label="달순 수집픽셀도감">
+    <noscript>달순 수집픽셀도감을 보려면 웹 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+  </main>
+  <footer class="footer shell">
+    <span class="footer-brand">달순 수집픽셀도감<span class="brand-period" aria-hidden="true">.</span></span>
+    <span>수집 기록은 이 브라우저에 저장됩니다.</span>
+  </footer>
+  <input id="collection-backup-file" type="file" accept=".json,application/json" hidden>
+  <dialog class="backup-dialog" id="backup-dialog" aria-labelledby="backup-dialog-title" aria-describedby="backup-summary">
+    <h2 id="backup-dialog-title">수집 기록 불러오기</h2>
+    <p id="backup-filename" class="backup-filename"></p>
+    <p id="backup-summary"></p>
+    <p id="backup-error" class="backup-error" role="alert"></p>
+    <form method="dialog" class="backup-actions">
+      <button type="submit" class="secondary-button" autofocus>취소</button>
+      <button type="button" class="primary-button" id="apply-backup">백업 적용</button>
+    </form>
+  </dialog>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>
