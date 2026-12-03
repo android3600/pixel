@@ -36,7 +36,7 @@ window.PIXELDEX_DATA = {
     { id: "cyber-shotguns", gameId: "cyberpunk-2077", parentId: "cyber-firearms", name: "샷건", description: "일반 샷건과 더블 배럴 샷건", art: "assets/sprites/budget-arms-carnage-256.png", theme: "cyber" },
     { id: "cyber-machine-guns", gameId: "cyberpunk-2077", parentId: "cyber-firearms", name: "머신건", description: "라이트 머신 건과 헤비 머신 건", art: "assets/sprites/constitutional-defender-256.png", theme: "cyber" },
     { id: "cyber-melee", gameId: "cyberpunk-2077", name: "근접 무기", description: "나이트 시티의 근접 장비", art: "assets/sprites/crowbar-256.png", theme: "cyber" },
-    { id: "cyber-tarot", gameId: "cyberpunk-2077", name: "타로 그라피티", description: "나이트 시티와 도그타운 곳곳의 타로 카드 벽화 및 관련 보상", art: "assets/sprites/no-image-256.png", theme: "cyber" },
+    { id: "cyber-tarot", gameId: "cyberpunk-2077", name: "타로 그라피티", description: "나이트 시티와 도그타운 곳곳의 타로 카드 벽화 및 관련 보상", art: "assets/sprites/cyber-tarot-major-fool-256.png", theme: "cyber" },
     { id: "cyber-clothing", gameId: "cyberpunk-2077", name: "의상 수집", description: "퀘스트·의류 상점·보상 상자에서 수집하는 특별 의상", art: "assets/sprites/no-image-256.png", theme: "cyber" },
     { id: "cyber-cyberware-style", gameId: "cyberpunk-2077", name: "사이버웨어 외형", description: "글램닥에서 수집하는 팔 사이버웨어 외형", art: "assets/sprites/no-image-256.png", theme: "cyber" },
     { id: "cyber-iconic-cyberware", gameId: "cyberpunk-2077", name: "아이코닉 사이버웨어", description: "고유 효과와 획득 경로를 가진 특별 사이버웨어", art: "assets/sprites/no-image-256.png", theme: "cyber" },
@@ -10421,9 +10421,11 @@ window.PIXELDEX_DATA = {
     "cyber-car-paint-road-scar", "cyber-car-paint-dazzling-encore",
     "cyber-car-paint-tactical-warning", "cyber-car-paint-short-fuse-neon"
   ];
+  // 타로 그라피티 43장은 id가 모두 cyber-tarot-로 시작합니다.
+  const drawnPrefixes = ["cyber-tarot-"];
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
-    if (!ids.has(item.id)) continue;
+    if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix))) continue;
     item.art = "assets/sprites/" + item.id + "-64.png";
     item.artGridSize = 64;
   }
