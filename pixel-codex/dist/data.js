@@ -37,7 +37,7 @@ window.PIXELDEX_DATA = {
     { id: "cyber-machine-guns", gameId: "cyberpunk-2077", parentId: "cyber-firearms", name: "머신건", description: "라이트 머신 건과 헤비 머신 건", art: "assets/sprites/constitutional-defender-256.png", theme: "cyber" },
     { id: "cyber-melee", gameId: "cyberpunk-2077", name: "근접 무기", description: "나이트 시티의 근접 장비", art: "assets/sprites/crowbar-256.png", theme: "cyber" },
     { id: "cyber-tarot", gameId: "cyberpunk-2077", name: "타로 그라피티", description: "나이트 시티와 도그타운 곳곳의 타로 카드 벽화 및 관련 보상", art: "assets/sprites/cyber-tarot-major-fool-256.png", theme: "cyber" },
-    { id: "cyber-clothing", gameId: "cyberpunk-2077", name: "의상 수집", description: "퀘스트·의류 상점·보상 상자에서 수집하는 특별 의상", art: "assets/sprites/no-image-256.png", theme: "cyber" },
+    { id: "cyber-clothing", gameId: "cyberpunk-2077", name: "의상 수집", description: "퀘스트·의류 상점·보상 상자에서 수집하는 특별 의상", art: "assets/sprites/cyber-iconic-clothing-johnny-samurai-jacket-256.png", theme: "cyber" },
     { id: "cyber-cyberware-style", gameId: "cyberpunk-2077", name: "사이버웨어 외형", description: "글램닥에서 수집하는 팔 사이버웨어 외형", art: "assets/sprites/cyber-glamdoc-arasaka-mantis-blades-256.png", theme: "cyber" },
     { id: "cyber-iconic-cyberware", gameId: "cyberpunk-2077", name: "아이코닉 사이버웨어", description: "고유 효과와 획득 경로를 가진 특별 사이버웨어", art: "assets/sprites/cyber-iconic-cyberware-cockatrice-256.png", theme: "cyber" },
     { id: "cyber-iconic-weapon-mods", gameId: "cyberpunk-2077", name: "아이코닉 무기 개조 부품", description: "퀘스트와 특수 제작으로 획득하는 고유 무기 개조 부품", art: "assets/sprites/cyber-iconic-mod-firecracker-256.png", theme: "cyber" },
@@ -10421,8 +10421,8 @@ window.PIXELDEX_DATA = {
     "cyber-car-paint-road-scar", "cyber-car-paint-dazzling-encore",
     "cyber-car-paint-tactical-warning", "cyber-car-paint-short-fuse-neon"
   ];
-  // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량은 id 접두사로 한꺼번에 연결합니다.
-  const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-"];
+  // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
+  const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix))) continue;
