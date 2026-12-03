@@ -40,9 +40,9 @@ window.PIXELDEX_DATA = {
     { id: "cyber-clothing", gameId: "cyberpunk-2077", name: "의상 수집", description: "퀘스트·의류 상점·보상 상자에서 수집하는 특별 의상", art: "assets/sprites/no-image-256.png", theme: "cyber" },
     { id: "cyber-cyberware-style", gameId: "cyberpunk-2077", name: "사이버웨어 외형", description: "글램닥에서 수집하는 팔 사이버웨어 외형", art: "assets/sprites/no-image-256.png", theme: "cyber" },
     { id: "cyber-iconic-cyberware", gameId: "cyberpunk-2077", name: "아이코닉 사이버웨어", description: "고유 효과와 획득 경로를 가진 특별 사이버웨어", art: "assets/sprites/no-image-256.png", theme: "cyber" },
-    { id: "cyber-iconic-weapon-mods", gameId: "cyberpunk-2077", name: "아이코닉 무기 개조 부품", description: "퀘스트와 특수 제작으로 획득하는 고유 무기 개조 부품", art: "assets/sprites/no-image-256.png", theme: "cyber" },
+    { id: "cyber-iconic-weapon-mods", gameId: "cyberpunk-2077", name: "아이코닉 무기 개조 부품", description: "퀘스트와 특수 제작으로 획득하는 고유 무기 개조 부품", art: "assets/sprites/cyber-iconic-mod-firecracker-256.png", theme: "cyber" },
     { id: "cyber-iconic-quickhacks", gameId: "cyberpunk-2077", name: "아이코닉 퀵핵", description: "상위 단계에서 해금되는 고유 퀵핵과 제작 사양서", art: "assets/sprites/no-image-256.png", theme: "cyber" },
-    { id: "cyber-vehicle-paint", gameId: "cyberpunk-2077", name: "차량 도색", description: "기간 한정 이벤트로 배포된 차량 도색", art: "assets/sprites/no-image-256.png", theme: "cyber" },
+    { id: "cyber-vehicle-paint", gameId: "cyberpunk-2077", name: "차량 도색", description: "기간 한정 이벤트로 배포된 차량 도색", art: "assets/sprites/cyber-car-paint-short-fuse-neon-256.png", theme: "cyber" },
     { id: "cyber-apartment-memorabilia", gameId: "cyberpunk-2077", name: "아파트 기념품", description: "임무와 선택으로 얻어 V의 아파트에 전시할 수 있는 기록품", art: "assets/sprites/no-image-256.png", theme: "cyber" },
     { id: "cyber-vehicles", gameId: "cyberpunk-2077", name: "차량 수집", description: "퀘스트와 탐험, 해금으로 소유 가능한 주요 개인 차량", art: "assets/sprites/no-image-256.png", theme: "cyber" },
     { id: "cyber-permanent-upgrades", gameId: "cyberpunk-2077", name: "영구 강화 수집품", description: "팬텀 리버티에서 한 번씩 획득할 수 있는 능력 강화와 퍽 조각", art: "assets/sprites/no-image-256.png", theme: "cyber" },
@@ -10409,5 +10409,22 @@ window.PIXELDEX_DATA = {
     if (item.gameId==='cyberpunk-2077' && item.subcategory==='ICON America') item.subcategory='아이콘 아메리카';
     if (item.gameId==='cyberpunk-2077' && item.subcategory==='NetWatch') item.subcategory='넷워치';
     if (item.gameId==='cyberpunk-2077' && item.subcategory) item.subcategory=item.subcategory.replace('Auto픽서','오토픽서').replace('Clampdown','클램프다운').replace('King 의상','킹 의상').replace('Ariadne','아리아드네').replace('Quadra','쿼드라').replace('Turbo-R','터보-R').replace('V-Tech','V-테크').replace('TwinTone','트윈톤').replace('MaxiWear','맥시웨어').replace('NUS Infiltrator','NUS 침투요원').replace('Witcher','위쳐').replace('MY REWARDS','내 보상').replace('NCPD Badge','NCPD 배지').replace('Corporate','기업인').replace('Fixer','픽서').replace('Media','미디어').replace('Netrunner','넷러너').replace('Nomad','노마드').replace('Rockerboy','록커보이').replace('Solo','솔로').replace('Techie','테키').replace('Auto픽서','오토픽서').replace('RAM 회복','RAM 회복');
+  }
+})();
+
+// 코드로 직접 찍은 64×64 도트 아이콘 (이미지 없던 아이템 보충)
+(() => {
+  const drawnArt = [
+    "ozobs-nose",
+    "cyber-iconic-mod-firecracker", "cyber-iconic-mod-hackatomy", "cyber-iconic-mod-severance",
+    "cyber-iconic-mod-wallpuncher", "cyber-iconic-mod-disjunctor",
+    "cyber-car-paint-road-scar", "cyber-car-paint-dazzling-encore",
+    "cyber-car-paint-tactical-warning", "cyber-car-paint-short-fuse-neon"
+  ];
+  const ids = new Set(drawnArt);
+  for (const item of window.PIXELDEX_DATA.items) {
+    if (!ids.has(item.id)) continue;
+    item.art = "assets/sprites/" + item.id + "-64.png";
+    item.artGridSize = 64;
   }
 })();
