@@ -51,7 +51,7 @@ window.PIXELDEX_DATA = {
     { id: "cyber-throwables", gameId: "cyberpunk-2077", parentId: "cyber-melee", name: "투척 무기", description: "투척 나이프와 도끼", art: "assets/sprites/agaou-256.png", theme: "cyber" },
     { id: "crimson-equipment", gameId: "crimson-desert", name: "특수 장비", description: "파이웰 곳곳에서 발견하는 무기와 방어구", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-weapons", gameId: "crimson-desert", parentId: "crimson-equipment", name: "무기", description: "탐험과 전투로 얻는 특별한 무기", art: "assets/sprites/crimson-darkbringer-256.png", theme: "crimson" },
-    { id: "crimson-armor", gameId: "crimson-desert", parentId: "crimson-equipment", name: "방어구", description: "지역과 보스에게서 찾는 특수 방어구", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-armor", gameId: "crimson-desert", parentId: "crimson-equipment", name: "방어구", description: "지역과 보스에게서 찾는 특수 방어구", art: "assets/sprites/crimson-knight-of-carnage-plate-helm-256.png", theme: "crimson" },
     { id: "crimson-accessories", gameId: "crimson-desert", parentId: "crimson-equipment", name: "장신구", description: "탐험과 임무에서 발견하는 반지와 귀걸이, 망토", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-mount-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "탈것 장비", description: "전설 탈것을 장식하고 능력치를 높이는 전용 장비", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-abyss", gameId: "crimson-desert", name: "봉인된 어비스 유물", description: "도전 과제를 여는 숨겨진 수집품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;
