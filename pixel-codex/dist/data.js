@@ -70,8 +70,8 @@ window.PIXELDEX_DATA = {
     { id: "crimson-abyss-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "어비스 기어", description: "무기와 방어구에 장착하는 특수 전투 효과", art: "assets/sprites/crimson-storms-echo-256.png", theme: "crimson" },
     { id: "crimson-bells", gameId: "crimson-desert", name: "파이웰의 종", description: "대륙 곳곳의 종을 울려 지도를 밝히는 탐험 목표", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-legendary-animals", gameId: "crimson-desert", name: "전설의 동물", description: "특별한 탈것과 장식품을 남기는 전설 동물", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-legendary-insects", gameId: "crimson-desert", name: "전설의 곤충", description: "희귀한 전설 곤충과 발견 위치를 기록하는 수집 항목", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-insects", gameId: "crimson-desert", name: "곤충 도감", description: "나비와 딱정벌레를 비롯한 파이웰의 곤충을 기록하는 자연 수집 항목", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-legendary-insects", gameId: "crimson-desert", name: "전설의 곤충", description: "희귀한 전설 곤충과 발견 위치를 기록하는 수집 항목", art: "assets/sprites/crimson-golden-rhinoceros-beetle-256.png", theme: "crimson" },
+    { id: "crimson-insects", gameId: "crimson-desert", name: "곤충 도감", description: "나비와 딱정벌레를 비롯한 파이웰의 곤충을 기록하는 자연 수집 항목", art: "assets/sprites/crimson-insect-monarch-256.png", theme: "crimson" },
     { id: "crimson-aquatic-mounts", gameId: "crimson-desert", name: "해양 탈것", description: "대해에서 길들이거나 발견해 등록하는 수중 탈것", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-aquatic-life", gameId: "crimson-desert", name: "수생 생물", description: "수중 생태계 도전에 필요한 민물·바닷물 물고기와 해양 생물 지식을 기록합니다. 전설 물고기는 전설의 동물 목록에 있습니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-legendary-ships", gameId: "crimson-desert", name: "전설 선박", description: "Charting the Unknown DLC에서 도면을 모아 건조하는 특별 선박", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables", "crimson-ship-equipment"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables", "crimson-ship-equipment", "crimson-insects", "crimson-legendary-insects"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;
