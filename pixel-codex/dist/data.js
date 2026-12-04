@@ -60,10 +60,10 @@ window.PIXELDEX_DATA = {
     { id: "crimson-management", gameId: "crimson-desert", name: "시설 경영", description: "해방한 거점의 사업 시설과 성장 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-residences", gameId: "crimson-desert", name: "거주지", description: "파이웰 곳곳의 새 집터와 건설 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-romance", gameId: "crimson-desert", name: "인연", description: "Charting the Unknown에서 만나는 주요 인연과 관계 퀘스트", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-dlc-stories", gameId: "crimson-desert", name: "새로운 이야기", description: "세 주인공의 DLC 후일담 이야기 진행 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-dlc-quests", gameId: "crimson-desert", name: "DLC 퀘스트", description: "Charting the Unknown 세 주인공 이야기와 그레이메인·대해 퀘스트를 기록합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-dlc-achievements", gameId: "crimson-desert", name: "DLC 도전과제", description: "Charting the Unknown에서 추가된 도전과제 7개를 추적합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-supply-contracts", gameId: "crimson-desert", name: "계약·허가증", description: "공급 계약 50종과 은행 허가증 2종을 추적합니다. 공급 계약서는 사용하면 소모됩니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-dlc-stories", gameId: "crimson-desert", name: "새로운 이야기", description: "세 주인공의 DLC 후일담 이야기 진행 기록", art: "assets/sprites/crimson-dlc-story-forged-resolve-256.png", theme: "crimson" },
+    { id: "crimson-dlc-quests", gameId: "crimson-desert", name: "DLC 퀘스트", description: "Charting the Unknown 세 주인공 이야기와 그레이메인·대해 퀘스트를 기록합니다.", art: "assets/sprites/crimson-dlc-quest-kliff-mapmaker-path-256.png", theme: "crimson" },
+    { id: "crimson-dlc-achievements", gameId: "crimson-desert", name: "DLC 도전과제", description: "Charting the Unknown에서 추가된 도전과제 7개를 추적합니다.", art: "assets/sprites/crimson-dlc-achievement-charter-256.png", theme: "crimson" },
+    { id: "crimson-supply-contracts", gameId: "crimson-desert", name: "계약·허가증", description: "공급 계약 50종과 은행 허가증 2종을 추적합니다. 공급 계약서는 사용하면 소모됩니다.", art: "assets/sprites/crimson-supply-contract-provisions-hernand-256.png", theme: "crimson" },
     { id: "crimson-animal-sightings", gameId: "crimson-desert", name: "희귀 생물 목격 기록", description: "파이웰과 대해에서 기록하는 희귀 동물·생물 목격 지식입니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-ships", gameId: "crimson-desert", name: "선박", description: "항구에서 구매하거나 파견으로 건조하는 일반 선박", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-ocean-islands", gameId: "crimson-desert", name: "대해의 섬", description: "Charting the Unknown에서 탐험하는 섬과 정박지", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables", "crimson-ship-equipment", "crimson-insects", "crimson-legendary-insects", "crimson-paintings", "crimson-aquatic-life", "crimson-marine-algae", "crimson-dyes"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables", "crimson-ship-equipment", "crimson-insects", "crimson-legendary-insects", "crimson-paintings", "crimson-aquatic-life", "crimson-marine-algae", "crimson-dyes", "crimson-dlc-stories", "crimson-dlc-quests", "crimson-dlc-achievements", "crimson-supply-contracts"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;
