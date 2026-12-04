@@ -99,6 +99,7 @@ a { color: inherit; text-decoration: none; }
 .theme-cyber { --theme: #745a0d; --stage: #fff6cf; --stage-edge: #efdda1; }
 .theme-gta { --theme: #9b4564; --stage: #faebf0; --stage-edge: #edcfd9; }
 .theme-crimson { --theme: #863b4b; --stage: #faebeb; --stage-edge: #e6c6ca; }
+.theme-mhwilds { --theme: #8a5a2b; --stage: #faf1e4; --stage-edge: #e8d3b4; }
 .theme-moon { --theme: #6346bc; --stage: #eee9fa; --stage-edge: #d9cef0; }
 .theme-neon { --theme: #944377; --stage: #f8e9f4; --stage-edge: #eacfe1; }
 .theme-star { --theme: #99602f; --stage: #fbefdd; --stage-edge: #eed5b5; }
@@ -113,8 +114,9 @@ a { color: inherit; text-decoration: none; }
 .theme-cyber .game-cover { background: linear-gradient(#fff200 94%, #080c16 94%); }
 .theme-gta .game-cover { background: linear-gradient(#644164, #9a637a 62%, #30243e); }
 .theme-crimson .game-cover { background: linear-gradient(#28171d, #462630 53%, #24171d); }
-:is(.theme-cyber, .theme-gta, .theme-crimson) .game-cover :is(img, canvas) { object-fit: contain; object-position: center; }
-:is(.theme-cyber, .theme-gta, .theme-crimson) .card-link:hover .game-cover :is(img, canvas) { transform: none; }
+.theme-mhwilds .game-cover { background: linear-gradient(#3a2a1c, #7a5532 55%, #2a1e14); }
+:is(.theme-cyber, .theme-gta, .theme-crimson, .theme-mhwilds) .game-cover :is(img, canvas) { object-fit: contain; object-position: center; }
+:is(.theme-cyber, .theme-gta, .theme-crimson, .theme-mhwilds) .card-link:hover .game-cover :is(img, canvas) { transform: none; }
 .pixel-cover { image-rendering: pixelated; }
 .game-status { position: absolute; top: .8rem; left: .8rem; display: inline-flex; align-items: center; gap: .38rem; padding: .25rem .55rem; border-radius: .25rem; border: 1px solid #ffffff72; box-shadow: 0 2px 4px #20132e3d; font-size: .875rem; line-height: 1.3; font-weight: 750; }
 .theme-gta .game-status { right: .8rem; left: auto; }
@@ -140,7 +142,8 @@ a { color: inherit; text-decoration: none; }
 .game-banner::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, #22182ffa 3%, #22182fd8 36%, #22182f62 75%, #22182f35); }
 .game-banner :is(img, canvas) { position: absolute; z-index: -2; width: 100%; height: 100%; inset: 0; object-fit: cover; object-position: 50% 48%; }
 .game-banner.theme-crimson { background: #2b1923; }
-.game-banner:is(.theme-gta, .theme-crimson) :is(img, canvas) { object-fit: contain; object-position: right center; }
+.game-banner.theme-mhwilds { background: #2e2116; }
+.game-banner:is(.theme-gta, .theme-crimson, .theme-mhwilds) :is(img, canvas) { object-fit: contain; object-position: right center; }
 .game-banner > div { padding: 1.8rem clamp(1.25rem, 5vw, 3rem); }
 .game-banner h1, .page-heading h1 { font-size: clamp(2.25rem, 4.7vw, 3.55rem); line-height: 1.16; letter-spacing: -.09em; font-weight: 850; }
 .banner-meta { margin-bottom: .3rem; font-size: .95rem; color: #e3d6fa; }
