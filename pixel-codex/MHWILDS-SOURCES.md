@@ -6,6 +6,6 @@
 - 한국어 공식 명칭: [인벤 몬스터 헌터 와일즈 DB](https://mhf.inven.co.kr/db/mhwilds/monster/) 페이지 제목, 나무위키 `몬스터 헌터 와일즈/지형` 문서(지역명·생태계 정점 이명)
 - 지역명: 경계의 모래 평원, 주홍빛 숲, 기름 솟는 계곡, 빙무의 절벽, 용도의 폐허
 - 확장팩 신규 몬스터는 한국어 공식 명칭과 출시 정보를 확인하지 못해 넣지 않았습니다.
-- 설명문은 공개 정보를 바탕으로 직접 쓴 짧은 요약입니다. 몬스터 이미지는 아직 없으며(`no-image`), 표지는 오리지널 도트 장면(`scripts/pixel-art/mhwilds_cover.py`)입니다.
+- 설명문은 공개 정보를 바탕으로 직접 쓴 짧은 요약입니다. 몬스터 아이콘은 원본 이미지를 볼 수 없어 이름·분류·알려진 특징으로 해석한 64×64 도트(`scripts/pixel-art/mhwilds_monsters.py`)이고, 표지는 오리지널 도트 장면(`scripts/pixel-art/mhwilds_cover.py`)입니다.
 
 `data/sources/mhwilds-large-monsters.json`을 고친 뒤 `node scripts/build-mhwilds.cjs`로 `dist/mhwilds-collectibles.js`를 다시 만듭니다.
