@@ -19,6 +19,9 @@ const equipment = unwrap("data/sources/gta6-equipment.json");
 const kentonTreasures = unwrap("data/sources/gta6-kenton-treasures.json");
 const snapmaticAnimals = unwrap("data/sources/gta6-snapmatic-animals.json");
 const bretTargetDecks = unwrap("data/sources/gta6-bret-target-decks.json");
+const ko = require("./gta6-ko.cjs");
+// Korean name first; the English original stays in englishName and keywords so it remains searchable.
+const named = (english, korean) => (korean === english ? { name: english } : { name: korean, englishName: english });
 const localizedNames = {
   mural: "1010 벽화",
   "ahol-street-art": "아홀 스트리트 아트",
@@ -216,22 +219,26 @@ const mapItem = (marker, category, prefix, kind) => {
   if (!category) throw new Error(`Unknown GTA 6 ${kind} category: ${marker.category}`);
   const coords = `${marker.x}, ${marker.y}`;
   const sourceUrl = `${mapPage}?feature=${encodeURIComponent(marker.category)}`;
+  const { name, englishName } = named(marker.name, kind === "collectible" && marker.category.startsWith("card-") ? ko.cardName(marker.name) : ko.markerName(marker.name));
+  const original = englishName ? ` 원문 이름: ${englishName}` : "";
+  const label = englishName ? `“${name}”(${englishName})` : `“${name}”`;
   const guide = marker.description
-    ? `지도 지점 이름은 “${marker.name}”입니다. ${marker.description} 지도에서 좌표 ${coords}를 확인하세요.`
-    : `지도에서 “${marker.name}” 지점을 찾아 확인하세요. 공개 지도 좌표는 ${coords}입니다.`;
+    ? `${ko.description(marker.description)} 지도에서 ${label} 지점을 찾으세요. 공개 지도 좌표는 ${coords}입니다.`
+    : `지도에서 ${label} 지점을 찾아 확인하세요. 공개 지도 좌표는 ${coords}입니다.`;
   return {
     id: `${prefix}${marker.id}`,
     gameId: "gta-vi",
     categoryId: category.id,
     subcategory: category.name,
-    name: marker.name,
-    description: `${category.name} 항목입니다. 공개 지도에 기록된 위치명: ${marker.name}.`,
+    name,
+    ...(englishName ? { englishName } : {}),
+    description: `${category.name} 항목입니다.${original}`,
     acquisition: {
       location: `레오니다 · 공개 지도 좌표 ${coords}`,
       mission: "자유 탐험 · 진행 목표 찾기",
       guide: `${guide} 위치 지도: ${sourceUrl}`
     },
-    keywords: [category.name, marker.name, "레오니다", "GTA 6", "수집·진행"],
+    keywords: [...new Set([category.name, name, marker.name, "레오니다", "GTA 6", "수집·진행"])],
     rarity: "common",
     art: "assets/sprites/no-image-256.png",
     sourceUrl
@@ -248,18 +255,22 @@ const supplementalItems = progressMarkers.map((marker) => {
   return mapItem(marker, category, "gta6-progress-", "progress");
 });
 
-const catalogRecord = ({ id, category, name, description, location, mission, guide, keywords = [] }) => ({
+const catalogRecord = ({ id, category, name: english, korean = english, description, location, mission, guide, keywords = [] }) => {
+  const { name, englishName } = named(english, korean);
+  return {
   id,
   gameId: "gta-vi",
   categoryId: category.id,
   subcategory: category.name,
   name,
-  description,
+  ...(englishName ? { englishName } : {}),
+  description: englishName ? `${description} 원문 이름: ${englishName}` : description,
   acquisition: { location, mission, guide },
-  keywords: [...new Set([category.name, name, "레오니다", "GTA 6", ...keywords])],
+  keywords: [...new Set([category.name, name, english, "레오니다", "GTA 6", ...keywords])],
   rarity: "common",
   art: "assets/sprites/no-image-256.png"
-});
+  };
+};
 
 const animalItems = [];
 const animalSourceRanges = animalGroups.slice(0, 7);
@@ -271,7 +282,8 @@ for (const [slug, name, count] of animalSourceRanges) {
       id: `gta6-animal-${animalItems.length + 1}`,
       category,
       name: animalName,
-      description: `${name} 동물 도감 항목입니다. 관찰 후 게임 내 진행도 > 동물에서 기록 여부를 확인하세요.`,
+      korean: ko.animalName(animalName),
+      description: `${name} 분류의 동물 도감 항목입니다. 관찰 후 게임 내 진행도 > 동물에서 기록 여부를 확인하세요.`,
       location: "레오니다 · 해당 동물의 서식 지역",
       mission: "자유 탐험 · 동물 관찰",
       guide: "쌍안경으로 동물을 관찰해 도감에 등록하세요. 고정 위치가 아닌 서식지 내 무작위 출현 항목입니다. 자세한 분류와 서식지 참고: https://hundomaps.com/animals/"
@@ -301,7 +313,8 @@ const baseVehicleItems = baseVehicles.map((vehicle, index) => {
     id: `gta6-base-vehicle-${index + 1}`,
     category,
     name: vehicle.name,
-    description: `${category.name} 기본 차량 모델입니다. WAiNK로 스캔하거나 직접 운전해 진행도에 기록하세요.`,
+    korean: ko.wordName(vehicle.name),
+    description: `${category.name} 분류의 기본 차량 모델입니다. WAiNK로 스캔하거나 직접 운전해 진행도에 기록하세요.`,
     location: "레오니다 · 도로 및 차량 출현 지역",
     mission: "자유 탐험 · 차량 발견",
     guide: `WAiNK 앱으로 스캔하거나 한 번 운전하면 발견 목록에 등록됩니다. 차량 목록은 https://hundomaps.com/vehicles/ 를 참고하세요.`
@@ -327,7 +340,8 @@ const standardWeaponItems = standardWeapons.map((weapon, index) => {
     id: `gta6-standard-weapon-${index + 1}`,
     category,
     name: weapon.name,
-    description: `GTA 6 표준 ${category.name} 무기입니다. 한 번 획득하면 무기 진행도에 등록됩니다.`,
+    korean: ko.wordName(weapon.name),
+    description: `${category.name} 분류의 표준 무기입니다. 한 번 획득하면 무기 진행도에 등록됩니다.`,
     location: "무기점·적의 무기 드롭·임무 보상",
     mission: "자유 탐험 · 무기 수집",
     guide: `무기점에서 구매하거나 적이 떨어뜨린 무기를 주우면 기록됩니다. 표준 무기 목록 참고: https://fullsweepmap.com/wiki/gta6-weapon-list/`
@@ -362,8 +376,9 @@ const equipmentItems = equipment.map((item, index) => catalogRecord({
   id: `gta6-equipment-${index + 1}`,
   category: equipmentCategory,
   name: item.name,
+  korean: ko.phrase(item.name),
   description: "스토리 진행 또는 상점 구매로 등록되는 장비입니다.",
-  location: item.location,
+  location: ko.placeText(item.location),
   mission: item.mission,
   guide: "진행 메뉴 > 장비에서 등록 여부를 확인하세요. 출처: https://www.powerpyx.com/gta-6-all-equipment/"
 }));
@@ -380,31 +395,34 @@ const kentonItems = kentonTreasures.map((item, index) => catalogRecord({
   id: `gta6-kenton-treasure-${index + 1}`,
   category: kentonCategory,
   name: item.name,
-  description: `${item.set} 잠수 지점에서 회수하는 켄턴 보물입니다.`,
-  location: `레오니다 해저 · ${item.set}`,
+  korean: ko.phrase(item.name),
+  description: `${ko.phrase(item.set)}(${item.set}) 잠수 지점에서 회수하는 켄턴 보물입니다.`,
+  location: `레오니다 해저 · ${ko.phrase(item.set)}`,
   mission: "켄턴 의뢰 · Search the Dive Sites",
-  guide: `잠수 장비와 금속 탐지기를 사용해 ${item.set} 현장을 탐색하세요. 세트 보물을 모두 회수해 켄턴에게 전달해야 합니다. 위치 및 보물 목록: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/`,
-  keywords: [item.set, "켄턴", "난파선", "수중 보물"]
+  guide: `잠수 장비와 금속 탐지기를 사용해 ${ko.phrase(item.set)} 현장을 탐색하세요. 세트 보물을 모두 회수해 켄턴에게 전달해야 합니다. 위치 및 보물 목록: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/`,
+  keywords: [ko.phrase(item.set), item.set, "켄턴", "난파선", "수중 보물"]
 }));
 const snapmaticItems = snapmaticAnimals.map((animal, index) => catalogRecord({
   id: `gta6-snapmatic-animal-${index + 1}`,
   category: snapmaticCategory,
   name: animal.name,
+  korean: ko.phrase(animal.name),
   description: "브렛의 메시지 단서를 받은 뒤 나타나는 희귀 동물 사냥·사진 의뢰입니다.",
-  location: `${animal.county} · ${animal.clue}`,
+  location: `${ko.phrase(animal.county)} · ${ko.placeText(animal.clue)}`,
   mission: "브렛의 타깃 덱·희귀 동물 의뢰",
   guide: "브렛의 단서를 먼저 받은 뒤 날씨가 맑을 때 찾아가세요. 처치 후 사체 사진을 찍어 전송하거나 안내된 방식으로 브렛에게 전달합니다. 위치 참고: https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
-  keywords: [animal.county, animal.clue, "희귀 동물", "스냅매틱"]
+  keywords: [ko.phrase(animal.county), animal.county, ko.placeText(animal.clue), animal.clue, "희귀 동물", "스냅매틱"]
 }));
 const bretDeckItems = bretTargetDecks.map((deck, index) => catalogRecord({
   id: `gta6-bret-target-deck-${index + 1}`,
   category: bretDeckCategory,
   name: deck.name,
-  description: `브렛의 사냥 타깃 덱입니다. 지정 동물: ${deck.targets}.`,
+  korean: ko.phrase(deck.name),
+  description: `브렛의 사냥 타깃 덱입니다. 지정 동물: ${ko.list(deck.targets)}.`,
   location: "레오니다 · 브렛의 메시지 단서에 표시되는 사냥 지역",
   mission: "브렛 의뢰 · Veteran Hunted 이후",
   guide: `지정 동물을 안내된 무기로 사냥하고 양호 또는 최상급 상태로 브렛에게 전달하세요. 타깃 목록: https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/`,
-  keywords: [deck.targets, "브렛", "사냥", "타깃 덱"]
+  keywords: [ko.list(deck.targets), deck.targets, "브렛", "사냥", "타깃 덱"]
 }));
 
 const goals = [
