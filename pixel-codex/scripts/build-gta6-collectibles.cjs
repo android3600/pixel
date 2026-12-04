@@ -222,8 +222,9 @@ const mapItem = (marker, category, prefix, kind) => {
   const { name, englishName } = named(marker.name, kind === "collectible" && marker.category.startsWith("card-") ? ko.cardName(marker.name) : ko.markerName(marker.name));
   const original = englishName ? ` 원문 이름: ${englishName}` : "";
   const label = englishName ? `“${name}”(${englishName})` : `“${name}”`;
-  const guide = marker.description
-    ? `${ko.description(marker.description)} 지도에서 ${label} 지점을 찾으세요. 공개 지도 좌표는 ${coords}입니다.`
+  const hint = marker.description ? ko.description(marker.description) : "";
+  const guide = hint
+    ? `${hint} 지도에서 ${label} 지점을 찾으세요. 공개 지도 좌표는 ${coords}입니다.`
     : `지도에서 ${label} 지점을 찾아 확인하세요. 공개 지도 좌표는 ${coords}입니다.`;
   return {
     id: `${prefix}${marker.id}`,
