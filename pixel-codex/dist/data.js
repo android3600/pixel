@@ -53,7 +53,7 @@ window.PIXELDEX_DATA = {
     { id: "crimson-weapons", gameId: "crimson-desert", parentId: "crimson-equipment", name: "무기", description: "탐험과 전투로 얻는 특별한 무기", art: "assets/sprites/crimson-darkbringer-256.png", theme: "crimson" },
     { id: "crimson-armor", gameId: "crimson-desert", parentId: "crimson-equipment", name: "방어구", description: "지역과 보스에게서 찾는 특수 방어구", art: "assets/sprites/crimson-knight-of-carnage-plate-helm-256.png", theme: "crimson" },
     { id: "crimson-accessories", gameId: "crimson-desert", parentId: "crimson-equipment", name: "장신구", description: "탐험과 임무에서 발견하는 반지와 귀걸이, 망토", art: "assets/sprites/crimson-accessory-ring-of-lightning-256.png", theme: "crimson" },
-    { id: "crimson-mount-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "탈것 장비", description: "전설 탈것을 장식하고 능력치를 높이는 전용 장비", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-mount-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "탈것 장비", description: "전설 탈것을 장식하고 능력치를 높이는 전용 장비", art: "assets/sprites/crimson-brynndor-wolf-armor-256.png", theme: "crimson" },
     { id: "crimson-abyss", gameId: "crimson-desert", name: "봉인된 어비스 유물", description: "도전 과제를 여는 숨겨진 수집품", art: "assets/sprites/crimson-sealed-hernand-abyssal-star-256.png", theme: "crimson" },
     { id: "crimson-trials", gameId: "crimson-desert", name: "시련의 정원", description: "연속 보스전 10개 조와 보상을 기록합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-sea-legends", gameId: "crimson-desert", name: "바다의 전설", description: "대해에서 만나는 전설 해양 생물과 도전 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -68,7 +68,7 @@ window.PIXELDEX_DATA = {
     { id: "crimson-ships", gameId: "crimson-desert", name: "선박", description: "항구에서 구매하거나 파견으로 건조하는 일반 선박", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-ocean-islands", gameId: "crimson-desert", name: "대해의 섬", description: "Charting the Unknown에서 탐험하는 섬과 정박지", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-abyss-gear", gameId: "crimson-desert", parentId: "crimson-equipment", name: "어비스 기어", description: "무기와 방어구에 장착하는 특수 전투 효과", art: "assets/sprites/crimson-storms-echo-256.png", theme: "crimson" },
-    { id: "crimson-bells", gameId: "crimson-desert", name: "파이웰의 종", description: "대륙 곳곳의 종을 울려 지도를 밝히는 탐험 목표", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-bells", gameId: "crimson-desert", name: "파이웰의 종", description: "대륙 곳곳의 종을 울려 지도를 밝히는 탐험 목표", art: "assets/sprites/crimson-bell-hernand-256.png", theme: "crimson" },
     { id: "crimson-legendary-animals", gameId: "crimson-desert", name: "전설의 동물", description: "특별한 탈것과 장식품을 남기는 전설 동물", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-legendary-insects", gameId: "crimson-desert", name: "전설의 곤충", description: "희귀한 전설 곤충과 발견 위치를 기록하는 수집 항목", art: "assets/sprites/crimson-golden-rhinoceros-beetle-256.png", theme: "crimson" },
     { id: "crimson-insects", gameId: "crimson-desert", name: "곤충 도감", description: "나비와 딱정벌레를 비롯한 파이웰의 곤충을 기록하는 자연 수집 항목", art: "assets/sprites/crimson-insect-monarch-256.png", theme: "crimson" },
@@ -79,20 +79,20 @@ window.PIXELDEX_DATA = {
     { id: "crimson-keepsakes", gameId: "crimson-desert", name: "기념품·기록물", description: "주요 임무와 수사 과정에서 얻는 이야기성 수집품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-paintings", gameId: "crimson-desert", name: "그림 수집품", description: "동물화·역사화·풍경화·초상화를 작품 등급별로 기록합니다.", art: "assets/sprites/crimson-painting-masterpiece-silence-of-dawn-256.png", theme: "crimson" },
     { id: "crimson-dyes", gameId: "crimson-desert", name: "염료 색상", description: "제작하거나 상인에게서 얻는 파이웰의 염료 색상을 추적합니다.", art: "assets/sprites/crimson-dye-red-3-256.png", theme: "crimson" },
-    { id: "crimson-upgrade-materials", gameId: "crimson-desert", name: "강화 재료", description: "특수 무기와 장비의 강화에 쓰이는 희귀 재료", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-upgrade-materials", gameId: "crimson-desert", name: "강화 재료", description: "특수 무기와 장비의 강화에 쓰이는 희귀 재료", art: "assets/sprites/crimson-leviakan-scale-256.png", theme: "crimson" },
     { id: "crimson-gatherables", gameId: "crimson-desert", name: "채집 도감", description: "약초·버섯, 광물, 고기와 목재 등 생활 도전에 필요한 자연 자원을 기록합니다.", art: "assets/sprites/crimson-gatherable-ginseng-256.png", theme: "crimson" },
     { id: "crimson-pets", gameId: "crimson-desert", name: "반려동물", description: "길들이거나 보살펴 동료로 맞이하는 동물과 외형별 수집 기록", art: "assets/sprites/crimson-pet-loafy-orange-cat-256.png", theme: "crimson" },
     { id: "crimson-pet-equipment", gameId: "crimson-desert", parentId: "crimson-equipment", name: "반려동물 장비", description: "반려동물 의상·모자와 동료 기능을 바꾸는 인장", art: "assets/sprites/crimson-pet-gear-cat-plate-helm-256.png", theme: "crimson" },
     { id: "crimson-livestock", gameId: "crimson-desert", name: "목장 가축", description: "그레이메인 야영지 목장에서 기르고 번식시킬 수 있는 가축", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-animal-products", gameId: "crimson-desert", name: "동물 생산물", description: "목장과 사냥으로 얻는 동물성 재료와 생산품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-small-tools", gameId: "crimson-desert", name: "작은 도구", description: "생활 기술과 탐험에 사용하는 수집 가능한 소형 도구", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-small-tools", gameId: "crimson-desert", name: "작은 도구", description: "생활 기술과 탐험에 사용하는 수집 가능한 소형 도구", art: "assets/sprites/crimson-small-tool-fine-fishing-rod-256.png", theme: "crimson" },
     { id: "crimson-marine-algae", gameId: "crimson-desert", name: "해양 조류", description: "파이웰 해안과 바다에서 발견하는 식용 해조류", art: "assets/sprites/crimson-marine-algae-laminaria-256.png", theme: "crimson" },
-    { id: "crimson-century-treasures", gameId: "crimson-desert", name: "세기의 보물", description: "수집 지식에 기록되는 희귀 장식 보물", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-household-collectibles", gameId: "crimson-desert", name: "생활 장식 수집품", description: "집을 꾸미거나 선물로 활용하는 용기와 장식품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-installables", gameId: "crimson-desert", name: "주택 설치물", description: "집과 거점 배치 모드에서 설치할 수 있는 기능성 가구·시설", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-building-manuals", gameId: "crimson-desert", name: "건축·제작 설계도", description: "주택과 시설 건설에 필요한 건축 지식·설계도 수집 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-containers", gameId: "crimson-desert", name: "용기 수집품", description: "재료와 형태별로 기록하는 파이웰의 용기·식기 수집품", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-ornaments", gameId: "crimson-desert", name: "장식품 수집 지식", description: "집과 거점을 꾸미는 장식품 지식 기록", art: "assets/sprites/no-image-256.png", theme: "crimson" }
+    { id: "crimson-century-treasures", gameId: "crimson-desert", name: "세기의 보물", description: "수집 지식에 기록되는 희귀 장식 보물", art: "assets/sprites/crimson-century-treasure-moonlit-frost-unicorn-statue-256.png", theme: "crimson" },
+    { id: "crimson-household-collectibles", gameId: "crimson-desert", name: "생활 장식 수집품", description: "집을 꾸미거나 선물로 활용하는 용기와 장식품", art: "assets/sprites/crimson-home-collectible-flower-basket-256.png", theme: "crimson" },
+    { id: "crimson-installables", gameId: "crimson-desert", name: "주택 설치물", description: "집과 거점 배치 모드에서 설치할 수 있는 기능성 가구·시설", art: "assets/sprites/crimson-installable-supply-storage-256.png", theme: "crimson" },
+    { id: "crimson-building-manuals", gameId: "crimson-desert", name: "건축·제작 설계도", description: "주택과 시설 건설에 필요한 건축 지식·설계도 수집 기록", art: "assets/sprites/crimson-manual-shade-on-the-sands-256.png", theme: "crimson" },
+    { id: "crimson-containers", gameId: "crimson-desert", name: "용기 수집품", description: "재료와 형태별로 기록하는 파이웰의 용기·식기 수집품", art: "assets/sprites/crimson-containers-glass-container-256.png", theme: "crimson" },
+    { id: "crimson-ornaments", gameId: "crimson-desert", name: "장식품 수집 지식", description: "집과 거점을 꾸미는 장식품 지식 기록", art: "assets/sprites/crimson-ornaments-starcluster-light-256.png", theme: "crimson" }
   ],
   items: [
     {
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables", "crimson-ship-equipment", "crimson-insects", "crimson-legendary-insects", "crimson-paintings", "crimson-aquatic-life", "crimson-marine-algae", "crimson-dyes", "crimson-dlc-stories", "crimson-dlc-quests", "crimson-dlc-achievements", "crimson-supply-contracts"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables", "crimson-ship-equipment", "crimson-insects", "crimson-legendary-insects", "crimson-paintings", "crimson-aquatic-life", "crimson-marine-algae", "crimson-dyes", "crimson-dlc-stories", "crimson-dlc-quests", "crimson-dlc-achievements", "crimson-supply-contracts", "crimson-household-collectibles", "crimson-ornaments", "crimson-small-tools", "crimson-containers", "crimson-installables", "crimson-building-manuals", "crimson-century-treasures", "crimson-upgrade-materials", "crimson-bells", "crimson-mount-gear"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;
