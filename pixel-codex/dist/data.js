@@ -80,7 +80,7 @@ window.PIXELDEX_DATA = {
     { id: "crimson-paintings", gameId: "crimson-desert", name: "그림 수집품", description: "동물화·역사화·풍경화·초상화를 작품 등급별로 기록합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-dyes", gameId: "crimson-desert", name: "염료 색상", description: "제작하거나 상인에게서 얻는 파이웰의 염료 색상을 추적합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
     { id: "crimson-upgrade-materials", gameId: "crimson-desert", name: "강화 재료", description: "특수 무기와 장비의 강화에 쓰이는 희귀 재료", art: "assets/sprites/no-image-256.png", theme: "crimson" },
-    { id: "crimson-gatherables", gameId: "crimson-desert", name: "채집 도감", description: "약초·버섯, 광물, 고기와 목재 등 생활 도전에 필요한 자연 자원을 기록합니다.", art: "assets/sprites/no-image-256.png", theme: "crimson" },
+    { id: "crimson-gatherables", gameId: "crimson-desert", name: "채집 도감", description: "약초·버섯, 광물, 고기와 목재 등 생활 도전에 필요한 자연 자원을 기록합니다.", art: "assets/sprites/crimson-gatherable-ginseng-256.png", theme: "crimson" },
     { id: "crimson-pets", gameId: "crimson-desert", name: "반려동물", description: "길들이거나 보살펴 동료로 맞이하는 동물과 외형별 수집 기록", art: "assets/sprites/crimson-pet-loafy-orange-cat-256.png", theme: "crimson" },
     { id: "crimson-pet-equipment", gameId: "crimson-desert", parentId: "crimson-equipment", name: "반려동물 장비", description: "반려동물 의상·모자와 동료 기능을 바꾸는 인장", art: "assets/sprites/crimson-pet-gear-cat-plate-helm-256.png", theme: "crimson" },
     { id: "crimson-livestock", gameId: "crimson-desert", name: "목장 가축", description: "그레이메인 야영지 목장에서 기르고 번식시킬 수 있는 가축", art: "assets/sprites/no-image-256.png", theme: "crimson" },
@@ -10424,7 +10424,7 @@ window.PIXELDEX_DATA = {
   // 타로 그라피티, 사이버웨어 외형, 영구 업그레이드, 아이코닉 사이버웨어, 아파트 기념품, 아이코닉 퀵핵, 차량, 의상은 id 접두사로 한꺼번에 연결합니다.
   const drawnPrefixes = ["cyber-tarot-", "cyber-glamdoc-", "cyber-permanent-food-", "cyber-perk-shard-", "cyber-relic-point-", "cyber-iconic-cyberware-", "cyber-apartment-", "cyber-iconic-quickhack-", "cyber-vehicle-", "cyber-autofixer-", "cyber-clothing-", "cyber-iconic-clothing-", "cyber-reward-"];
   // 붉은사막은 id 접두사가 카테고리와 겹치지 않아 카테고리 단위로 연결합니다.
-  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment"]);
+  const drawnCategories = new Set(["crimson-weapons", "crimson-armor", "crimson-accessories", "crimson-equipment", "crimson-abyss-gear", "crimson-abyss", "crimson-pets", "crimson-pet-equipment", "crimson-gatherables"]);
   const ids = new Set(drawnArt);
   for (const item of window.PIXELDEX_DATA.items) {
     if (!ids.has(item.id) && !drawnPrefixes.some((prefix) => item.id.startsWith(prefix)) && !drawnCategories.has(item.categoryId)) continue;
