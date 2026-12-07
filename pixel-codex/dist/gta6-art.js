@@ -112,14 +112,17 @@
       "gta6-style-discoveries": "gta6-progress-clothing-071",
       "gta6-activity-challenges": "gta6-progress-stunt-jump-001",
       "gta6-animal-discoveries": "gta6-animal-1",
-      "gta6-equipment-discoveries": "gta6-equipment-1"
+      "gta6-equipment-discoveries": "gta6-equipment-1",
+      "gta6-collectible-spots": "gta6-hidden-package-016",
+      "gta6-activity-spots": "gta6-progress-stunt-jump-001",
+      "gta6-pickup-spots": "gta6-standard-weapon-33"
   };
   for (const category of data.categories) {
     if (headerArt[category.id]) category.art = "assets/sprites/" + headerArt[category.id] + "-256.png";
   }
   for (const item of data.items) {
     if (item.gameId !== "gta-vi") continue;
-    item.art = "assets/sprites/" + item.id + "-64.png";
+    item.art = "assets/sprites/" + (item.artId || item.id) + "-64.png";
     item.artGridSize = 64;
   }
 })();

@@ -478,6 +478,74 @@ const goalItems = goals.map(([slug, name, target, description, guide]) => ({
 }));
 
 const catalogItems = [...animalItems, ...baseVehicleItems, ...standardWeaponItems, ...equipmentItems, ...kentonItems, ...snapmaticItems, ...bretDeckItems];
-const output = `// GTA 6 collectibles, progression markers, and 100% goals. See GTA6-COLLECTIBLES-SOURCES.md.\n(() => {\n  const data = window.PIXELDEX_DATA;\n  data.categories.push(...${JSON.stringify(categories)});\n  data.items.push(...${JSON.stringify(items)}, ...${JSON.stringify(supplementalItems)}, ...${JSON.stringify(catalogItems)}, ...${JSON.stringify(goalItems)});\n})();\n`;
+
+// 도감 범위. 기본값 compact는 이름 미확인 슬롯을 빼고, 같은 모양이 반복되는 위치 표식을 종류별 한 칸으로 묶습니다.
+// 원본 전체(4,216칸)를 다시 만들려면 GTA6_DEX_SCOPE=full 로 실행하세요. 원본 데이터는 지우지 않습니다.
+const dexScope = process.env.GTA6_DEX_SCOPE || "compact";
+const detailedMarkerCategory = (id) => id.startsWith("gta6-card-") || [
+  "gta6-progress-standout-vehicle",
+  "gta6-progress-wyman-car",
+  "gta6-progress-unique-weapon",
+  "gta6-progress-clothing-pickups"
+].includes(id);
+const spotCategories = {
+  "gta6-collectible-items": { id: "gta6-collectible-spots", name: "위치 수집품", description: "지도 곳곳에 흩어진 수집품을 종류별로 한 칸씩 기록합니다." },
+  "gta6-activity-challenges": { id: "gta6-activity-spots", name: "활동 장소", description: "지도에 표시되는 활동·도전 지점을 종류별로 한 칸씩 기록합니다." },
+  "gta6-weapon-discoveries": { id: "gta6-pickup-spots", name: "획득 지점", description: "무기·낙하산을 주울 수 있는 지점을 종류별로 한 칸씩 기록합니다." }
+};
+let outCategories = categories;
+let outItems = [...items, ...supplementalItems, ...catalogItems, ...goalItems];
+if (dexScope !== "full") {
+  const unconfirmedIds = new Set([vehicleUnknownCategory.id, standardWeaponUnknownCategory.id, variantUnknownCategory.id]);
+  const isUnconfirmed = (item) => unconfirmedIds.has(item.categoryId) || /미확인/.test(item.name);
+  const categoryById = new Map(categories.map((category) => [category.id, category]));
+  const markerItems = [...items, ...supplementalItems];
+  const grouped = new Map();
+  for (const item of markerItems) {
+    if (detailedMarkerCategory(item.categoryId)) continue;
+    if (!grouped.has(item.categoryId)) grouped.set(item.categoryId, []);
+    grouped.get(item.categoryId).push(item);
+  }
+  const usedSpotCategories = new Map();
+  const summaryItems = [];
+  for (const [categoryId, members] of grouped) {
+    const category = categoryById.get(categoryId);
+    const spot = spotCategories[category.parentId];
+    if (!spot) throw new Error(`No summary category for ${category.parentId}`);
+    usedSpotCategories.set(spot.id, { ...spot, parentId: category.parentId });
+    const first = members[0];
+    const target = `${category.name} ${members.length}곳`;
+    summaryItems.push({
+      id: `${categoryId}-all`,
+      artId: first.id,
+      gameId: "gta-vi",
+      categoryId: spot.id,
+      subcategory: spot.name,
+      name: target,
+      description: `레오니다 전역에 있는 ${category.name} ${members.length}곳을 한 칸으로 묶은 항목입니다.`,
+      acquisition: {
+        location: `레오니다 전역 · ${members.length}곳`,
+        mission: "자유 탐험 · 진행 목표 찾기",
+        guide: `개별 위치는 공개 지도에서 확인하세요. 위치 지도: ${first.sourceUrl}`
+      },
+      keywords: [...new Set([category.name, spot.name, target, "레오니다", "GTA 6", "수집·진행"])],
+      rarity: "common",
+      art: "assets/sprites/no-image-256.png",
+      sourceUrl: first.sourceUrl
+    });
+  }
+  outItems = [
+    ...markerItems.filter((item) => detailedMarkerCategory(item.categoryId)),
+    ...summaryItems,
+    ...catalogItems.filter((item) => !isUnconfirmed(item)),
+    ...goalItems
+  ];
+  const liveCategories = new Set(outItems.map((item) => item.categoryId));
+  const spotList = [...usedSpotCategories.values()].map((spot) => ({ id: spot.id, gameId: "gta-vi", parentId: spot.parentId, name: spot.name, description: spot.description, art: "assets/sprites/no-image-256.png", theme: "gta" }));
+  outCategories = [...categories, ...spotList].filter((category) => !category.parentId || liveCategories.has(category.id));
+  outCategories = outCategories.filter((category) => category.parentId || liveCategories.has(category.id) || outCategories.some((child) => child.parentId === category.id));
+}
+const output = `// GTA 6 collectibles, progression markers, and 100% goals. See GTA6-COLLECTIBLES-SOURCES.md.\n(() => {\n  const data = window.PIXELDEX_DATA;\n  data.categories.push(...${JSON.stringify(outCategories)});\n  data.items.push(...${JSON.stringify(outItems)});\n})();\n`;
 fs.writeFileSync(path.join(root, "dist/gta6-collectibles.js"), output, "utf8");
-console.log(`Wrote ${items.length} collectible locations, ${supplementalItems.length} progress locations, ${animalItems.length} animal entries, ${baseVehicleItems.length} base vehicles, ${standardWeaponItems.length} weapon entries, ${equipmentItems.length} equipment entries, ${kentonItems.length} Kenton treasures, ${snapmaticItems.length} Snapmatic animals, ${bretDeckItems.length} Bret target decks, and ${goalItems.length} completion goals.`);
+console.log(`Scope ${dexScope}: ${outItems.length} entries in ${outCategories.length} categories.`);
+console.log(`Source: ${items.length} collectible locations, ${supplementalItems.length} progress locations, ${animalItems.length} animal entries, ${baseVehicleItems.length} base vehicles, ${standardWeaponItems.length} weapon entries, ${equipmentItems.length} equipment entries, ${kentonItems.length} Kenton treasures, ${snapmaticItems.length} Snapmatic animals, ${bretDeckItems.length} Bret target decks, and ${goalItems.length} completion goals.`);
